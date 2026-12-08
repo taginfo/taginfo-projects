@@ -54,6 +54,7 @@ gb_uprn_postcode https://raw.githubusercontent.com/rskedgell/rskedgell-osm/main/
 geofabrik_free_shapes https://download.geofabrik.de/taginfo-free-shapes.json
 geooccitania https://openstreetmap-oc.org/?rest_route=/geooccitania/v1/taginfo
 guru_maps https://raw.githubusercontent.com/GuruMaps/MapStyle/master/taginfo.json
+hejlegeplads https://hejlegeplads.dk/taginfo.json
 highschoolmascotmap https://raw.githubusercontent.com/watmildon/HighSchoolMascotMap/refs/heads/main/tagInfo.json
 historic_place https://gk.historic.place/taginfo/historic.place.json
 histosm https://histosm.org/taginfo.json
