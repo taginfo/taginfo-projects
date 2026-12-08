@@ -312,6 +312,7 @@ urbis_best_addresss_brussels_compare https://raw.githubusercontent.com/PasLoin/U
 usage_bot_commons https://raw.githubusercontent.com/bjh21/usage-bot/main/taginfo-commons.json
 valhalla https://raw.githubusercontent.com/valhalla/valhalla/master/taginfo.json
 validador_ine https://raw.githubusercontent.com/OSM-es/validador-ine/main/taginfo.json
+vanlife https://vanlifetribu.com/taginfo.json
 veggiekarte https://codeberg.org/piratenpanda/veggiekarte/raw/branch/main/data/taginfo.json
 vespucci https://raw.githubusercontent.com/MarcusWolschon/osmeditor4android/master/taginfo.json
 vespucci_style https://raw.githubusercontent.com/MarcusWolschon/osmeditor4android/master/taginfo-style.json
