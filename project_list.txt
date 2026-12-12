@@ -277,7 +277,7 @@ someoneelse_style https://raw.githubusercontent.com/SomeoneElseOSM/SomeoneElse-s
 someoneelse_vector_sve01 https://raw.githubusercontent.com/SomeoneElseOSM/SomeoneElse-vector-extract/main/resources/taginfo_sve01.json
 speierling_projekt https://github.com/basilstotz/speierling-projekt/raw/refs/heads/main/taginfo.json
 spielplatzkarte https://raw.githubusercontent.com/SupaplexOSM/spielplatzkarte/main/taginfo/taginfo.json
-strassenraumkarte https://raw.githubusercontent.com/SupaplexOSM/strassenraumkarte-neukoelln/main/mapstyle/taginfo/taginfo.json
+strassenraumkarte https://raw.githubusercontent.com/osmberlin/strassenraumkarte/main/docs/taginfo.json
 streetferret https://www.streetferret.com/taginfo.json
 streets_gl https://raw.githubusercontent.com/StrandedKitty/streets-gl/main/docs/taginfo.json
 subway_exit_map https://kyle.kiwi/subway-exit-map/taginfo.generated.json
