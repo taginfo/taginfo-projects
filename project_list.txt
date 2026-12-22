@@ -253,6 +253,7 @@ pelias https://cdn.jsdelivr.net/npm/pelias-openstreetmap/taginfo.json
 pizzarank https://pizzarank.it/taginfo.json
 polygon_features https://raw.githubusercontent.com/tyrasd/osmtogeojson/taginfo/project.json
 portal_streuobst https://portal-streuobst.de/taginfo.json
+portolea https://portolea.com/taginfo.json
 power_grid https://www.flosm.org/src/projects/powergrid_taginfo.json
 pride_map https://raw.githubusercontent.com/Lumikeiju/pride-map/main/taginfo.json
 prism https://raw.githubusercontent.com/Jungle-Bus/prism/main/docs/taginfo.json
