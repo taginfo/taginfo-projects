@@ -2,7 +2,6 @@ accessmap https://raw.githubusercontent.com/TaskarCenterAtUW/AccessMap/main/tagi
 administrative_boundaries https://www.flosm.org/src/projects/administrative_boundaries_taginfo.json
 adret https://adret.studio/taginfo.json
 aed_mapa https://github.com/openstreetmap-polska/aed-mapa/raw/main/taginfo.json
-alelehti https://raw.githubusercontent.com/aeronavtik/alelehti-osm/main/taginfo.json
 alm_osm2wdm https://gitlab.com/yukaimaps/yukaimaps-osm2wdm/-/raw/main/doc/taginfo.json
 anyfinder https://anyfinder.app/taginfo.json
 architects_in_osm https://osm.ascolteo.fr/taginfo.json
@@ -257,6 +256,7 @@ portal_streuobst https://portal-streuobst.de/taginfo.json
 power_grid https://www.flosm.org/src/projects/powergrid_taginfo.json
 pride_map https://raw.githubusercontent.com/Lumikeiju/pride-map/main/taginfo.json
 prism https://raw.githubusercontent.com/Jungle-Bus/prism/main/docs/taginfo.json
+promolet_fi https://raw.githubusercontent.com/aeronavtik/promolet-fi-osm/main/taginfo.json
 ptna https://ptna.openstreetmap.de/taginfo.json
 publicartexplorer https://codeberg.org/toz/PublicArtExplorer/raw/branch/main/taginfo.json
 raba_kgz_import https://raba.openstreetmap.si/taginfo.json
