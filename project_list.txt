@@ -269,6 +269,7 @@ scout_washington_dc https://raw.githubusercontent.com/RSid/scout/main/docs/tagin
 seamap_overlay https://raw.githubusercontent.com/hholzgra/mapnik-seamap-overlay/refs/heads/main/taginfo.json
 serbia_address_import https://gitlab.com/osm-serbia/adresniregistar/-/raw/main/ar/addresses-taginfo.json
 shortbread_tiles https://shortbread-tiles.org/taginfo.json
+slopie https://slopie.app/site/taginfo.json
 slovenia_address_import https://raw.githubusercontent.com/openstreetmap-si/GursAddressesForOSM/master/taginfo.json
 smrender https://raw.githubusercontent.com/rahra/smrender/refs/heads/master/doc/taginfo.json
 someoneelse_mkgmap_ajt02 https://raw.githubusercontent.com/SomeoneElseOSM/mkgmap_style_ajt/master/taginfo_ajt02.json
