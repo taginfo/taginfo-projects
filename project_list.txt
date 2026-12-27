@@ -221,6 +221,7 @@ osm_americana https://americanamap.org/taginfo.json
 osm_api_js https://raw.githubusercontent.com/osmlab/osm-api-js/main/taginfo.json
 osm_carto_de https://raw.githubusercontent.com/giggls/openstreetmap-carto-de/master/taginfo.json
 osm_detailed_overlays https://raw.githubusercontent.com/twpol/osm-tiles/main/Documentation/taginfo.json
+osm_gtfs_sync https://osm-nz.github.io/osm-conflation-engine/taginfo-gtfs.auto-generated.json
 osm_inspector_addresses https://raw.githubusercontent.com/ltog/osmi-addresses/master/taginfo.json
 osm_link_validator https://codeberg.org/strubbl/osm-link-validator/raw/branch/main/tmpl/static/taginfo.json
 osm_maps_for_garmin https://raw.githubusercontent.com/roballey/OSM_Maps_For_Garmin/refs/heads/master/taginfo.json
